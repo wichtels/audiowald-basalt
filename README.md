@@ -47,7 +47,8 @@ finding the sound are left to you. Basalt builds these into the workstation itse
 | Song planning: form, keys, chords, playing patterns → finished tracks | – | **CONCEPT + assistant** |
 | Learn to play the piano inside the music program | – | **12 levels, live jam units** |
 | One key plays a whole chord with voice leading | rarely | **CHORD** |
-| Vocal tuning, vocal studio chain and vocoder | plugins | **built in (VOICE)** |
+| Vocal tuning, vocal studio, harmony voices and vocoder | plugins | **built in (VOICE)** |
+| A multi-track live looper over the whole app | plugins or hardware | **LOOPER** |
 | A speech synthesizer that sings your lyrics | – | **SPEAK** |
 | Move sound in 3D with your hands in front of a camera (experimental) | – | **✓** |
 | Persian tuning (dastgāh, koron and sori notes) on every track | – | **✓** |
@@ -83,7 +84,8 @@ finding the sound are left to you. Basalt builds these into the workstation itse
   oscillators for sharp saw chords), an acoustic
   **Piano** (physically modelled - strings, felt hammer, soundboard - or recorded Grand and Upright), a
   **Guitar** (modelled strings - nylon, steel, 12-string, jazz, electric and bass guitar - with amps, cabs,
-  pedals, a fretboard and strumming patterns), sound clouds from recordings (Texture, Spectra) and a Sampler.
+  pedals, a fretboard and strumming patterns - or strummed in the air in front of a camera), sound clouds from
+  recordings (Texture, Spectra) and a Sampler.
 - 985 presets; every change you make to a preset is remembered.
 - Two layers per sound (STACK or SPLIT), unison, glide, JUST (pure tuning on every chord), two LFOs, an 8-slot modulation matrix, XY pad.
 - Arpeggiator, a 16-step SEQ that plays chords in your scale, an 8-step GATE.
@@ -114,6 +116,8 @@ finding the sound are left to you. Basalt builds these into the workstation itse
 **Song**
 - CONCEPT and the Composition Assistant (see above).
 - EXPAND LOOP: a loop of 4 to 16 bars becomes a whole song in one of 9 genres, with transitions.
+- LOOPER (Alt+L): a multi-track looper floating over every page - every loop is a track of the song; record,
+  overdub, undo, scenes A-D, catch what you just played, and put the jam into the song.
 - TRACKS: record keys, knob moves and the microphone (with count-in and metronome); piano roll with chord
   tool, quantize and automation; arranger for whole bars and clips across all tracks; faders, mute and solo;
   undo for the whole song.
@@ -134,9 +138,13 @@ finding the sound are left to you. Basalt builds these into the workstation itse
   the drums and the master - each with its own window, saved with the song and in the export.
 
 **Voice**
-- Tune your singing (natural or hard tune) to the key, the chord or the notes you play; a lead-vocal
-  studio chain; formant, robot and harmony voices; a vocoder that lets your voice - or a recorded or
-  imported vocal - shape another sound.
+- Tune your singing (natural or hard tune) to the key, the chord or the notes you play; formant and robot;
+  a vocoder that lets your voice - or a recorded or imported vocal - shape another sound.
+- VOCAL STUDIO, a lead-vocal chain without latency: gate, noise reduction, pops and breaths; low cut, mud,
+  body, presence, air; ride, compressor (Classic, Smooth, Punch), de-esser, smoothing of harsh resonances;
+  warmth, shine, density; double, a delay in note values, room, plate or hall, slapback; a meter; 12 sounds.
+- HARMONY: 1 to 8 voices sing with you - by the key, the chords of the song, the piano roll or the keys you
+  play (also exactly the notes you hold); each voice with its own register, formant and place.
 - SPEAK SYNTHESIZER: type words and Basalt speaks or sings them, one syllable per note, in English or
   German, with 20 ready voices - also through the vocoder as a robot voice. A see-through head speaks along.
 
@@ -157,6 +165,17 @@ finding the sound are left to you. Basalt builds these into the workstation itse
 ## Changelog
 
 The same list is in Basalt: **Settings → CHANGELOG**.
+
+### 0.3.3 - 2026-11-28
+
+- Vocal Studio: CLEAN - Gate, Noise, Pops, Breath
+- Vocal Studio: Ride, Mud, Smooth, Shine; Comp Classic / Smooth / Punch
+- Vocal Studio: Delay in note values, Hall, Length, Pre; meter IN / GR / OUT
+- Vocal Studio: 12 sounds (Pop, R&B, Rock, Rap, Ballad, Dreamy, Backing, Speech, Stage ...)
+- De-Ess: bright vowels stay
+- Harmony: 1-8 voices to your singing - by key, chords, piano roll or the keys you play; 14 styles
+- Looper: multi-track looper over every page (Alt+L) - scenes, catch, into the song
+- Air Guitar: strum in the air in front of the camera, chords on the keyboard
 
 ### 0.3.2 - 2026-11-25
 
