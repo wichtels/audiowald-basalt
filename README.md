@@ -16,14 +16,17 @@ This repository holds the versions only (no source code).
 
 ## Install
 
-1. Download `Audiowald-Basalt-Setup-<version>.exe` from the newest entry under **Releases**.
+1. Download the newest version: [Audiowald-Basalt-Setup-latest.exe](https://wichtel.art/basalt/Audiowald-Basalt-Setup-latest.exe)
+   (from wichtel.art; the file is named with its version).
 2. Run it. If Windows warns ("Windows protected your PC"), choose **More info → Run anyway** - the test
    versions are not signed yet.
-3. Start Basalt. In the demo the top bar shows **DEMO** with the time remaining in the session.
+3. Start Basalt and accept the licence agreement. In the demo the top bar shows **DEMO** with the time remaining
+   in the session.
 4. With a **licence key** (**ENTER KEY** in the top bar) Basalt runs without limit and fully offline. The
    same key works on your other computers too.
 
-**Updates** come by themselves: when a new version is out, **UPDATE** appears in the top bar - DOWNLOAD,
+**Updates:** if you allow it at the first start (or later with AUTO CHECK in Settings), Basalt looks for new versions
+by itself; otherwise CHECK NOW in Settings. When a new version is out, **UPDATE** appears in the top bar - DOWNLOAD,
 then INSTALL. Basalt closes, updates silently and starts again. Your sounds, songs and settings stay.
 
 **VST3 plugin:** at the first installation the setup asks whether Basalt should also be installed as a VST3
@@ -162,9 +165,25 @@ finding the sound are left to you. Basalt builds these into the workstation itse
 
 ---
 
+## Legal
+
+Licence agreement, privacy notice and the licences of the components of others: in Basalt under
+**Settings → About & legal**. Legal notice: [wichtel.art/impressum.html](https://wichtel.art/impressum.html) ·
+privacy policy of the website: [wichtel.art/datenschutz.html](https://wichtel.art/datenschutz.html).
+VST is a registered trademark of Steinberg Media Technologies GmbH.
+
 ## Changelog
 
 The same list is in Basalt: **Settings → CHANGELOG**.
+
+### 0.3.4 - 2026-11-29
+
+- Help: new handbook with pictures, search, subject index and keyboard shortcuts
+- Looper: track button in two - left PLAY, right REC
+- Looper: parts of the song - load a part at the cursor or a bar, NEXT PART
+- Looper: CLICK ticks all the time; REC just after the 1 still starts on the 1
+- Updates now come from the Audiowald website (wichtel.art) - automatic check only if you agree
+- First start: licence agreement; Settings: About & legal with privacy and third-party licences
 
 ### 0.3.3 - 2026-11-28
 
