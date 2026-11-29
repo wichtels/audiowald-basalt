@@ -82,8 +82,8 @@ finding the sound are left to you. Basalt builds these into the workstation itse
 ## All features
 
 **Sound**
-- Sixteen synth models: classic polysynths (Six, Six-0, Six-106, Jove 8, Oberon X, Prophetic 6, P08), a
-  fat mono / poly synth (Voyage), six-operator FM (Hex 7), modern virtual analogue (Hyper), Raw (three plain
+- Sixteen synth models: seven classic analogue-style polysynths, a
+  fat mono / poly synth, a six-operator FM synth, modern virtual analogue (Hyper), Raw (three plain
   oscillators for sharp saw chords), an acoustic
   **Piano** (physically modelled - strings, felt hammer, soundboard - or recorded Grand and Upright), a
   **Guitar** (modelled strings - nylon, steel, 12-string, jazz, electric and bass guitar - with amps, cabs,
